@@ -552,6 +552,6 @@ kb get nodes
 
 This V2.0 Practice Strengthened My Understanding Of How A Kubernetes Cluster Is Built And Configured From The Ground Up On AWS EC2. More Importantly, It Helped Me Understand How **Bash Scripting Can Be Used To Automate Infrastructure And Kubernetes Setup Tasks**.
 
-Through This Project, I Gained Practical Experience With **AWS EC2, Linux, Containerd, Kubeadm, Kubelet, Kubectl, Crictl, Calico, Kubernetes Networking, Master/Worker Architecture, And Shell Scripting**.
+Through This Project, I Gained Practical Experience With **AWS EC2, Linux, Containerd, Kubeadm, Kubelet, Kubectl, Crictl, Calico, Kubernetes Networking, Master/Slave Architecture, And Shell Scripting**.
 
 Moving From Manual Configuration In My Previous Practice To A More **Script-Based And Repeatable Deployment Approach In V2.0** Was An Important Step In My DevOps Learning Journey.
