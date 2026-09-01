@@ -12,7 +12,7 @@ The **Master Initialization Script** Was Used To Initialize The Kubernetes Contr
 
 After Building The Cluster, I Practiced Basic Kubernetes Operations Including Verifying Nodes, Creating Pods, Creating Services, Exposing Applications Through NodePort, And Managing Kubernetes Resources Using Kubectl.
 
-The Main Focus Of V2.0 Was **Automation, Reusability, And Better Understanding Of Kubernetes Cluster Deployment** Rather Than Repeating Every Configuration Step Manually.
+The Main Focus Of V2.0 Was **Automation, Reusability, And Better Understanding Of Kubernetes Cluster Deployment** Rather Than Repeating Every Configuration setup Manually.
 
 # Architecture
 
