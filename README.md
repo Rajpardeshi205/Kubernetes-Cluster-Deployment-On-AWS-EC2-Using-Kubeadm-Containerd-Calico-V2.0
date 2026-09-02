@@ -413,6 +413,9 @@ Add `alias kb='kubectl'` To The Very End Of The File.
 
 ![image.png](/Images/image%2015.png)
 
+
+Appy Changes
+
 ```jsx
 source /etc/profile
 ```
